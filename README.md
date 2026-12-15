@@ -167,14 +167,11 @@ My work centres on **backend engineering and distributed systems**: services tha
   <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
 </p>
 
-<!--
-  LeetCode stats card: replace YOUR_LEETCODE_USERNAME, then remove these comment markers.
 <p align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
-    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Inter&ext=heatmap&border=0&radius=10" alt="LeetCode stats" />
+  <a href="https://leetcode.com/u/RAM_PRASAD_CHOUDHARY/">
+    <img src="https://leetcard.jacoblin.cool/RAM_PRASAD_CHOUDHARY?theme=dark&font=Inter&ext=heatmap&border=0&radius=10" alt="LeetCode stats" />
   </a>
 </p>
--->
 
 ---
 
@@ -185,6 +182,9 @@ I'm open to conversations about **backend engineering, distributed systems and S
 <p>
   <a href="https://www.linkedin.com/in/ram-prasad-choudhary/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/RamprasadChoudhary"><img src="https://img.shields.io/badge/GitHub-Follow-161b22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/RAM_PRASAD_CHOUDHARY/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:ramchoudhary90860@gmail.com"><img src="https://img.shields.io/badge/Email-ramchoudhary90860%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:+919785731728"><img src="https://img.shields.io/badge/Phone-%2B91%209785731728-25D366?style=for-the-badge&logo=phone&logoColor=white" alt="Phone" /></a>
 </p>
 
 <p align="center">
